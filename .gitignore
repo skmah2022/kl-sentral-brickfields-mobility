@@ -1,0 +1,21 @@
+# Raw and intermediate data are not committed - they come from licensed
+# government/OSM sources and must be downloaded fresh by each student,
+# not redistributed through the repo.
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+
+# Large generated outputs - keep the scripts that make them, not the files
+outputs/figures/*
+!outputs/figures/.gitkeep
+outputs/tables/*
+!outputs/tables/.gitkeep
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+*.log

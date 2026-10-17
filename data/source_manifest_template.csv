@@ -1,0 +1,23 @@
+source_id,content,url,filename,retrieved_at,coverage_start,coverage_end,licence,sha256,notes
+D1,Rapid Rail daily origin-destination trips (CSV),https://data.gov.my/data-catalogue/ridership_od_rapidrail_daily,,,,,,,landing page; direct file links below
+D1,Rapid Rail daily OD trips (CSV direct),https://storage.data.gov.my/transportation/rail/rapidrail_2026_daily.csv,,,,,,,large file - may exceed row limits in Excel
+D1,Rapid Rail daily OD trips (Parquet direct),https://storage.data.gov.my/transportation/rail/rapidrail_2026_daily.parquet,,,,,,,preferred format for the full annual file
+D2,Headline public transport daily ridership (CSV),https://storage.data.gov.my/transportation/ridership_headline.csv,,,,,,,landing page: https://data.gov.my/data-catalogue/ridership_headline
+D3,KTMB daily ridership (CSV),https://storage.data.gov.my/transportation/ktmb/ridership_ktmb_daily.csv,,,,,,,landing page: https://data.gov.my/data-catalogue/ridership_ktmb_daily
+D4,Komuter hourly origin-destination trips (CSV),https://storage.data.gov.my/transportation/ktmb/komuter_2026.csv,,,,,,,landing page: https://data.gov.my/data-catalogue/ridership_od_komuter
+D5,GTFS static - Prasarana Rapid Rail KL,https://api.data.gov.my/gtfs-static/prasarana?category=rapid-rail-kl,,,,,,,API docs: https://developer.data.gov.my/realtime-api/gtfs-static
+D5,GTFS static - Rapid Bus KL,https://api.data.gov.my/gtfs-static/prasarana?category=rapid-bus-kl,,,,,,,
+D5,GTFS static - MRT Feeder Bus,https://api.data.gov.my/gtfs-static/prasarana?category=rapid-bus-mrtfeeder,,,,,,,
+D5,GTFS static - KTMB,https://api.data.gov.my/gtfs-static/ktmb,,,,,,,~2% of KL bus stop_times removed per data.gov.my documentation - verify at download
+D6,OpenStreetMap export (pedestrian/street features),https://www.openstreetmap.org/export,,,,,,,ODbL licence; use Overpass turbo for a precise polygon query instead of the raw export tool
+D6,Overpass turbo query tool,https://overpass-turbo.eu/,,,,,,,recommended tool for extracting the KL Sentral / Brickfields study-area polygon
+D6,Geofabrik Malaysia-Singapore-Brunei extract,https://download.geofabrik.de/asia/malaysia-singapore-brunei.html,,,,,,,alternative bulk .osm.pbf extract if Overpass is rate-limited
+D7,APAD public transit network information,https://www.apad.gov.my/index.php/en/?id=128&option=com_sppagebuilder&view=page,,,,,,,service/interchange verification
+D7,KTMB route maps,https://www.ktmb.com.my/MapsAndRoute.html,,,,,,,
+D7,MRT Corp - Muzium Negara station page,https://www.mymrt.com.my/projects/kajang-line/stations/muzium-negara-kl-sentral/,,,,,,,
+D7,MRT Corp - Muzium Negara station plan (PDF),https://www.mymrt.com.my/wp-content/uploads/2024/11/S15-MUZIUM-NEGARA.pdf,,,,,,,entrance / level plan
+D8,DBKL guidelines directory (KL Bike Ped Design Guidelines + Masterplan 2019-2028),https://www.dbkl.gov.my/en/garis-panduan/,,,,,,,locate the two named documents in this directory
+D8,National Transport Policy 2019-2030 (PDF),https://www.pmo.gov.my/wp-content/uploads/2019/10/National-Transport-Policy-2019_2030EN.pdf,,,,,,,
+D8,UN-Habitat SDG indicator 11.2.1 metadata (PDF),https://unhabitat.org/sites/default/files/2020/11/metadata_on_sdg_indicator_11.2.1_2020_1.pdf,,,,,,,
+D8,DBKL school-zone safety announcement (Dec 2025),https://www.dbkl.gov.my/en/news-events/usaha-meningkatkan-keselamatan-jalan-di-kawasan-sekolah,,,,,,,context only - not proof of completed works
+D8,DBKL lift replacement procurement notice (Nov 2025),https://www.dbkl.gov.my/files/iklan-bil-42-2025_pindaan-07112025-%282%29.pdf,,,,,,,context only - planned asset work
