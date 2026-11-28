@@ -28,14 +28,17 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
 pip install pandas numpy pyarrow networkx shapely matplotlib
 python scripts/analysis/run_all.py
-git status          # no changes listed = your results match the committed ones
+git status          # no tables listed = your results match the report
 ```
 
 `run_all.py` runs `ridership.py`, `komuter.py`, `gtfs.py`, `network.py`,
 `coverage.py` and `basemap.py` in order (about 30 seconds) and rewrites
 `outputs/tables/*.csv` and `outputs/figures/fig1_basemap.png`. Because the
 committed copies are the results used in the report, `git status` or
-`git diff` shows immediately whether anything changed. Run one step only with
+`git diff outputs/tables` shows immediately whether any number changed.
+`fig1_basemap.png` may still be listed as modified on another computer,
+because matplotlib writes its version into the file, even when the picture
+is pixel-for-pixel the same. Run one step only with
 `python scripts/analysis/run_all.py network.py`.
 
 | Script | Report item | Output |
@@ -66,28 +69,22 @@ original general-purpose scaffold. The numbers in the report come from
 
 ```
 data/
-  source_manifest_template.csv      starter manifest with every D1-D8 URL
-  station_crosswalk_template.csv    operator/service -> analytical station id
-  entrance_register_template.csv    fill in after verifying real coordinates
-  destination_register_template.csv
-  raw/        D1..D8/   <- downloaded files go here (gitignored)
-  interim/               <- gitignored scratch space
-  processed/             <- derived tables the scripts write (commit these)
+  raw/D1..D6/                 open data used in the report (committed)
+  raw/D7, raw/D8/             reference PDFs, local only (download from manifest URLs)
+  processed/source_manifest.csv   URL, retrieval date, bytes, SHA-256, licence per raw file
+  DATA_INVENTORY.md / .csv    what each file is used for, and which were flagged not useful
+  station_crosswalk.csv, entrance_register.csv, destination_register.csv
+  _superseded_templates/      the original blank templates
 docs/
-  research_protocol.pdf      the original 13-page protocol, versioned here
-  download_checklist.md      exact URLs + where each file goes
-  task_division_and_timeline.md
+  research_protocol.pdf, download_checklist.md, task_division_and_timeline.md
 scripts/
-  utils.py                     shared constants (study area, corridor endpoints, geometry helpers)
-  01_build_manifest.py          hashes/logs whatever is in data/raw/
-  02_process_ridership.py       D1-D4: daily/monthly/weekday-weekend/station-pair tables
-  03_process_gtfs.py            D5: GTFS stop/service validity checks
-  04_build_pedestrian_network.py D6: walk network + corridor route directness, 3 accessibility scenarios
-  05_visualize.py                figures for the report (skips gracefully if an input is missing)
+  analysis/                   the scripts behind the report (run_all.py runs them in order)
+  01_..05_*.py, utils.py      original scaffold, unit-tested
 tests/
-  test_pipeline_logic.py        18 tests against synthetic fixtures - no real data needed
+  test_pipeline_logic.py      18 tests against synthetic fixtures
 outputs/
-  figures/, tables/              generated, gitignored except .gitkeep
+  tables/                     result tables used in the report (reference copies)
+  figures/fig1_basemap.png    Figure 1
 ```
 
 ## Setup
