@@ -15,17 +15,52 @@ prediction task in the brief that would call for a trained model, so none
 is built here - introducing one would add unverifiable complexity without
 answering the research question.
 
-## What's real and what isn't yet
+## Quick start: reproduce the report's results
+
+The open data used in the report is included in `data/raw/` (D1, D2, D4, D5, D6),
+so after cloning you can re-run every number behind the report's tables and
+Figure 1.
+
+```bash
+git clone https://github.com/skmah2022/kl-sentral-brickfields-mobility.git
+cd kl-sentral-brickfields-mobility
+python -m venv .venv
+# Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
+pip install pandas numpy pyarrow networkx shapely matplotlib
+python scripts/analysis/run_all.py
+git status          # no changes listed = your results match the committed ones
+```
+
+`run_all.py` runs `ridership.py`, `komuter.py`, `gtfs.py`, `network.py`,
+`coverage.py` and `basemap.py` in order (about 30 seconds) and rewrites
+`outputs/tables/*.csv` and `outputs/figures/fig1_basemap.png`. Because the
+committed copies are the results used in the report, `git status` or
+`git diff` shows immediately whether anything changed. Run one step only with
+`python scripts/analysis/run_all.py network.py`.
+
+| Script | Report item | Output |
+| --- | --- | --- |
+| ridership.py | Table 1, Indicator 3, Executive Summary figures | station_avg_daily_baseline.csv, weekday_weekend.csv, monthly_avg_entries.csv |
+| komuter.py | Figure 2, Section 3.1 | komuter_klsentral_hourly_weekday.csv |
+| gtfs.py | Section 2.2 transport supply (prints stops in the study area) | printed only |
+| network.py | Table 2, Indicator 2, corridors C1 to C6 | corridor_results.csv, corridor_paths.json |
+| coverage.py | Figure 3, Indicator 1, Table 3 | coverage_indicator.csv, bus_stop_frequency.csv, buildings_1km.csv |
+| basemap.py | Figure 1 | outputs/figures/fig1_basemap.png |
+
+Sources, retrieval dates, byte sizes, SHA-256 checksums and licences for every
+raw file are in `data/processed/source_manifest.csv`. The reference PDFs
+(D7, D8) are not in the repo because of their size; download them from the
+URLs in the manifest into `data/raw/D7/` and `data/raw/D8/` if you need them.
+`data/DATA_INVENTORY.md` explains what each file is used for and which files
+were flagged as not useful.
+
+## Original scaffold (scripts/01 to 05)
+
 
 Everything in `scripts/` runs and is unit-tested (`pytest tests/ -v`,
-18/18 passing) against small synthetic fixtures. **No real government or
-OSM data is bundled** - the course sandbox used to write this code cannot
-reach `data.gov.my`, Overpass, or the DBKL/PMO document servers (only
-package registries and GitHub are reachable from there), so the actual
-download has to happen from a normal internet connection - i.e. any team
-member's own laptop. `docs/download_checklist.md` has the exact URLs
-(pulled from the protocol document's own link list) and where to save each
-file. Once the files are in `data/raw/...`, every script runs end-to-end.
+18/18 passing) against small synthetic fixtures. These scripts are the
+original general-purpose scaffold. The numbers in the report come from
+`scripts/analysis/` (see Quick start above).
 
 ## Repository layout
 
@@ -91,6 +126,5 @@ pytest tests/ -v        # should show 18 passed, with zero data downloaded
 ## GitHub workflow for the group
 
 See `docs/task_division_and_timeline.md` for who owns what and when. In short:
-one branch per student, pull requests into `main`, at least one teammate
-reviews before merging, and only `data/processed/` + `outputs/` are
-committed - never `data/raw/`.
+fork or branch, open a pull request into `master`, and have at least one
+teammate review before merging. Do not commit the large D7/D8 PDFs.

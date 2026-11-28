@@ -1,7 +1,0 @@
-operator,service,source_station_id,source_name,analytical_station_id,evidence
-Prasarana,LRT/KTM/ETS interchange,,KL Sentral,KL_SENTRAL,fill in exact source_station_id once D1 schema is inspected
-Prasarana,Monorail,,KL Sentral,KL_SENTRAL,verify whether Monorail reports a separate station code
-MRT Corp,Kajang Line,,Muzium Negara,MUZIUM_NEGARA,
-KTMB,Komuter,,KL Sentral,KL_SENTRAL,check whether KTMB uses a different station code than Prasarana for the same physical station
-KTMB,ETS,,KL Sentral,KL_SENTRAL,
-ERL,KLIA Transit/Ekspres,,KL Sentral,KL_SENTRAL,confirm ERL is even present in D1/D3 - it may only appear in its own public reporting

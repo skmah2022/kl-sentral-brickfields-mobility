@@ -1,4 +1,0 @@
-entrance_id,station_id,latitude,longitude,level,access_rule,opening_hours,evidence_date,evidence_source
-E01,KL_SENTRAL,,,,,,,fill in after checking the official station plan / Google Maps / a dated site photo - do not use the approximate utils.py coordinates in the final report
-E02,MUZIUM_NEGARA,,,,,,,
-E03,KL_SENTRAL_MONORAIL,,,,,,,

@@ -1,0 +1,7 @@
+destination_id,name,category,latitude,longitude,evidence_date,evidence_source,verified_on_site
+X01,Little India commercial strip (Jalan Tun Sambanthan),commercial,3.1290537,101.6840403,2026-11-28,OSM node 4327707896,no
+X02,"Malaysian Association for the Blind, Jalan Tebing",community / disability,3.1321371,101.6909148,2026-11-28,OSM node 4619797635; address https://mab.org.my/contact/,no
+X03,SMK La Salle Brickfields,school,3.1269758,101.6831243,2026-11-28,OSM bus stop node 4625323164,no
+X04,Methodist College Kuala Lumpur,college,3.1304258,101.6896349,2026-11-28,OSM way 374381002,no
+X05,NU Sentral mall,commercial / transfer,3.1325,101.6872,2026-11-28,OSM POIs within NU Sentral,no
+X06,Muzium Negara,heritage,3.1374,101.6874,2026-11-28,MRT Corp station page,no

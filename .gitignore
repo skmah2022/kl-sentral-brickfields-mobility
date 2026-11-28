@@ -1,16 +1,20 @@
-# Raw and intermediate data are not committed - they come from licensed
-# government/OSM sources and must be downloaded fresh by each student,
-# not redistributed through the repo.
-data/raw/*
-!data/raw/.gitkeep
+# Raw data. The open datasets the analysis needs (D1, D2, D4, D5, D6) ARE
+# committed so teammates can clone and re-run everything. They are open data
+# (data.gov.my open data terms, OpenStreetMap ODbL) and are attributed in
+# data/processed/source_manifest.csv. Large reference PDFs (D7, D8, some over
+# 50 MB) and flagged files stay local. Re-download them from the manifest URLs.
+data/raw/D7/
+data/raw/D8/
+data/raw/_flagged_not_useful/
 data/interim/*
 !data/interim/.gitkeep
 
-# Large generated outputs - keep the scripts that make them, not the files
-outputs/figures/*
-!outputs/figures/.gitkeep
-outputs/tables/*
-!outputs/tables/.gitkeep
+# Generated outputs. The report's result tables and Figure 1 ARE committed as
+# the reference results to compare against after re-running. Only bulky
+# intermediates are ignored.
+outputs/tables/graphs.pkl
+outputs/tables/points.json
+*.pkl
 
 __pycache__/
 *.pyc

@@ -1,0 +1,10 @@
+facility,network_threshold_m,pct_buildings,pct_footprint_area
+rail entrance,400,34.5,44.5
+rail entrance,500,48.8,56.1
+rail entrance,800,81.1,86.0
+rail entrance,1000,88.3,92.3
+any scheduled bus stop,400,58.4,61.7
+any scheduled bus stop,500,70.2,71.2
+frequent bus stop (>=6/hr AM),400,53.3,55.4
+frequent bus stop (>=6/hr AM),500,65.4,66.7
+SDG 11.2.1 rule (500 m bus OR 1 km rail),-,90.3,93.6

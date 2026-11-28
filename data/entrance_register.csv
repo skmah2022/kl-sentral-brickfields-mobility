@@ -1,0 +1,10 @@
+entrance_id,station_id,name,latitude,longitude,level,access_rule,opening_hours,evidence_date,evidence_source,verified_on_site
+E01,KL_SENTRAL,KJ15 KL Sentral main concourse,3.1341106,101.6865153,deck,"public, fare gates inside",station hours,2026-11-28,OSM node 5391767170,no
+E02,KL_SENTRAL,KL Sentral East Entrance,3.1347881,101.6871271,deck,public,station hours,2026-11-28,OSM node 11292475708,no
+E03,KL_SENTRAL,KL Sentral North Entrance,3.1348908,101.6860718,deck,public,station hours,2026-11-28,OSM node 11292475710,no
+E04,KL_SENTRAL,KL Sentral West Entrance,3.133832,101.6855317,ground,public,station hours,2026-11-28,OSM node 7046007300,no
+E05,MUZIUM_NEGARA,KG15 Muzium Negara Entrance A,3.1369804,101.6879474,ground,public,station hours,2026-11-28,"OSM node 5044809569, wheelchair=yes",no
+E06,MUZIUM_NEGARA,KG15 Muzium Negara Entrance B,3.1373368,101.6877014,ground,public,station hours,2026-11-28,"OSM node 5044809568, wheelchair=yes",no
+E07,KL_SENTRAL_MONORAIL,MR1 KL Sentral Monorail Entrance A,3.1328157,101.6878032,elevated via NU Sentral,"public, via mall",mall and station hours,2026-11-28,OSM node 9504210028,no
+E08,KL_SENTRAL_MONORAIL,MR1 KL Sentral Monorail Entrance C,3.1328275,101.6877622,elevated via NU Sentral,"public, via mall",mall and station hours,2026-11-28,OSM node 10830050822,no
+E09,TUN_SAMBANTHAN,MR2 Tun Sambanthan Entrance A,3.1315206,101.6909066,ground,public,station hours,2026-11-28,OSM node 9504210024,no

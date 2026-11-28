@@ -1,0 +1,9 @@
+operator,service,source_station_id,source_name,analytical_station_id,evidence
+Prasarana,LRT Kelana Jaya,KJ15: KL Sentral,KL Sentral,KL_SENTRAL,D1 code; GTFS stop KJ15
+Prasarana,KL Monorail,MR01: KL Sentral,KL Sentral,KL_SENTRAL_MONORAIL,"D1 code; GTFS stop MR1. Separate gated system, no fare-paid link to KJ15"
+Prasarana,KL Monorail,MR02: Tun Sambanthan,Tun Sambanthan,TUN_SAMBANTHAN,D1 code; GTFS stop MR2
+MRT Corp / Rapid Rail,MRT Kajang Line,KG15: Muzium Negara,Muzium Negara,MUZIUM_NEGARA,D1 code; GTFS stop KG15
+Prasarana,LRT Kelana Jaya,KJ16: Bank Rakyat Bangsar,Bank Rakyat Bangsar,BANGSAR,D1 code; GTFS stop KJ16
+KTMB,Komuter,KL Sentral,KL Sentral,KL_SENTRAL,D4 station name; GTFS stop 19100
+KTMB,ETS / Intercity,19100,KL SENTRAL,KL_SENTRAL,KTMB GTFS stop 19100
+ERL,KLIA Ekspres / Transit,not in open data,KL Sentral,KL_SENTRAL,Not present in D1 to D5
